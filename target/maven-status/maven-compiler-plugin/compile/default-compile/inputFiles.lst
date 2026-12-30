@@ -1,0 +1,10 @@
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/config/ApplicationConfig.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/service/ContactService.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/controller/ContactController.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/repository/ContactRepository.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/model/Contact.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/Application.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/dto/ContactDto.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/controller/MainController.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/dto/ResultDto.java
+/home/artembaloban/jenkins-task1/src/main/java/com/softserve/service/impl/ContactServiceImpl.java
